@@ -1,0 +1,80 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Build result
+*.exe
+*.exe~
+*.exe
+*.exe~
+api.exe
+server.exe
+
+# Executable map the executable
+e-commerce-api
+
+# Dependency folders
+vendor/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Go workspace
+go.work
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Coverage
+coverage.out
+coverage.txt
+*.cover
+*.coverage
+
+# Release assets
+dist/
+build/
+release/
+
+# Config files (optional, keep .gitignore for .env)
+config/local.*
+config/dev.*
+config/prod.*
